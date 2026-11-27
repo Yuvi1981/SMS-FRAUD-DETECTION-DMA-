@@ -31,6 +31,19 @@ env/
 Thumbs.db
 desktop.ini
 
+# Media & Archives (large files)
+*.mkv
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
 # Logs
 *.log
 npm-debug.log*
